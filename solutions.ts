@@ -40,3 +40,9 @@ return courses.filter((course: Course): boolean => {
 });
 }
 
+function pluckValues<T, K extends keyof T>(items: T[], key: K): T[K][] {
+return items.map((item: T): T[K] => {
+    return item[key];
+});
+}
+
