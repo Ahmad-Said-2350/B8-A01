@@ -20,3 +20,11 @@ const [latitude, longitude, locationName] = coordinate;
 return `Location: ${locationName} (${latitude}, ${longitude})`;
 }
 
+function concatenateArrays<T>(...arrays: T[][]): T[] {
+const combinedArray: T[] = [];
+for (const currentArray of arrays) {
+    combinedArray.push(...currentArray);
+}
+return combinedArray;
+}
+
