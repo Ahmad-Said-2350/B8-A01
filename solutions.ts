@@ -28,3 +28,15 @@ for (const currentArray of arrays) {
 return combinedArray;
 }
 
+interface Course {
+title: string;
+students: number;
+isPublished: boolean;
+}
+
+function getPopularCourses(courses: Course[], minStudents: number): Course[] {
+return courses.filter((course: Course): boolean => {
+    return course.isPublished && course.students >= minStudents;
+});
+}
+
